@@ -4,7 +4,7 @@
 
 <img align="right" alt="Data Engineering" width="400" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif">
 
-- 🔭 I'm currently working as a **Consultant Data & Process Intelligence** at **Silamir**
+- 🔭 I'm currently working as a **Consultant Data
 - 🌱 I'm deepening my expertise in **Azure Cloud** ☁️, **Databricks** 🧱 and **Spark** ⚡
 - 🏆 I'm a proud **Hult Prize International Winner** — Top 50 Worldwide 🌍
 - ⚡ I have a thing for **Hackathons** (Can't resist the adrenaline rush 🔥👨‍💻)
